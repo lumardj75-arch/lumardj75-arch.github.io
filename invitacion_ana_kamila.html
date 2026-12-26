@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07152f">
+<title>Los XV de Ana Kamila</title>
+<style>
+:root{--navy:#06142d;--navy2:#0b2450;--silver:#e6edf8;--muted:#b9c8df;--blue:#6e9bd7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#183969 0,#081a38 42%,#030b1b 100%);color:var(--silver);font-family:Georgia,'Times New Roman',serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#9fc8ff 1px,transparent 1.5px);background-size:83px 83px,127px 127px;background-position:0 0,37px 51px}
+main{max-width:760px;margin:auto;padding:22px 16px 64px;position:relative}
+section{position:relative;margin:18px auto;padding:34px 22px;text-align:center;border:1px solid #9db5d8;border-radius:22px;background:linear-gradient(145deg,rgba(13,36,76,.92),rgba(3,13,31,.96));box-shadow:0 15px 55px #0008,inset 0 0 25px #7da7df12;overflow:hidden}
+section:before{content:"✧  ❧  ✧";display:block;color:#c7d7ee;letter-spacing:9px;font-size:18px;margin-bottom:18px}
+.kicker{letter-spacing:4px;text-transform:uppercase;font-size:11px;color:#c6d5eb}
+h1{font-size:clamp(38px,9vw,68px);font-weight:400;line-height:1.03;margin:16px 0;color:#f4f6fc;text-shadow:0 0 22px #8cbaff55}
+h2{font-size:clamp(27px,6vw,40px);font-weight:400;margin:8px 0 18px}
+.script{font-style:italic;color:#dce8f8}
+.xv{font-size:clamp(76px,18vw,130px);line-height:1;color:#e8eef8;text-shadow:0 0 14px #8abaff,0 0 38px #6795d8}
+.ornament{font-size:28px;color:#b9cce8;letter-spacing:8px}
+p{font-size:17px;line-height:1.65;color:#e2eaf6;margin:12px auto;max-width:570px}
+.small{font-size:14px;color:var(--muted)}
+button,.button{display:inline-block;border:1px solid #d9e5f7;background:linear-gradient(135deg,#dce8f8,#8eaed8);color:#07152f;padding:14px 23px;border-radius:999px;font-weight:bold;font-size:15px;text-decoration:none;cursor:pointer;box-shadow:0 5px 24px #6d9ed855}
+button:hover,.button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.envelope{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.seal{width:170px;height:125px;border:1px solid #dce7f7;border-radius:10px 10px 30px 30px;display:grid;place-items:center;margin:22px auto;background:linear-gradient(145deg,#173b70,#07152f);box-shadow:0 0 35px #8bbaff33;clip-path:polygon(0 0,100% 0,100% 75%,50% 100%,0 75%)}
+.seal span{font-size:54px;color:#e5edf8}
+.hidden{display:none}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.detail{padding:15px 10px;border:1px solid #718fb8;border-radius:14px;background:#ffffff08}
+.detail strong{display:block;font-size:19px;margin-top:7px}
+.detail span{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b9cce8}
+.flower{position:absolute;font-size:42px;opacity:.42;filter:drop-shadow(0 0 9px #8abaff)}
+.f1{top:8px;left:8px}.f2{bottom:8px;right:8px}
+footer{text-align:center;color:#9fb4d3;font-size:12px;padding:20px}
+@media(max-width:420px){section{padding:28px 16px}.details{gap:8px}.detail strong{font-size:17px}}
+</style>
+</head>
+<body>
+<main>
+<section class="envelope" id="inicio">
+  <div class="kicker">Una invitación muy especial</div>
+  <div class="seal"><span>XV</span></div>
+  <div class="ornament">✧ ❦ ✧</div>
+  <h2 class="script">Estás invitado a celebrar</h2>
+  <h1>Los quince años<br>de Ana Kamila</h1>
+  <p class="small">Con cariño, hemos preparado esta invitación para compartir contigo una noche inolvidable.</p>
+  <button onclick="document.getElementById('historia').classList.remove('hidden');document.getElementById('historia').scrollIntoView({behavior:'smooth'})">Abrir invitación ✨</button>
+</section>
+
+<section id="historia" class="hidden">
+  <div class="flower f1">❀</div><div class="flower f2">✿</div>
+  <div class="kicker">Un sueño hecho realidad</div>
+  <div class="ornament">♕</div>
+  <p>Hace quince años llegó a nuestras vidas una niña que llenó nuestros días de amor, alegría y esperanza.</p>
+  <p>Hoy, al verla crecer y convertirse en una hermosa joven, nuestros corazones se llenan de orgullo y emoción.</p>
+  <p>Como padres, queremos celebrar este momento tan especial rodeados de las personas que han sido parte de su camino.</p>
+  <h2 class="script">Con todo nuestro amor,<br>sus padres</h2>
+</section>
+
+<section>
+  <div class="kicker">Con la bendición de Dios</div>
+  <div class="xv">XV</div>
+  <div class="ornament">✧ ❦ ✧</div>
+  <div class="kicker">Mis quince años</div>
+  <h1>Ana Kamila</h1>
+  <h2 class="script">Trigos Sandoval</h2>
+  <p>Será un honor contar con tu presencia en esta fecha que guardaré por siempre en mi corazón.</p>
+</section>
+
+<section>
+  <div class="kicker">Ceremonia religiosa</div>
+  <h2 class="script">Primero, demos gracias a Dios</h2>
+  <p>Nos alegrará mucho que nos acompañes en la Santa Misa para recibir la bendición de Dios en este día tan especial.</p>
+  <div class="details">
+    <div class="detail"><span>Fecha</span><strong>Sábado<br>9 de enero de 2027</strong></div>
+    <div class="detail"><span>Hora</span><strong>6:00 p. m.</strong></div>
+  </div>
+  <div class="ornament">✧ ♕ ✧</div>
+  <p><strong>Catedral San Luis Beltrán</strong></p>
+  <a class="button" href="https://www.google.com/maps/search/?api=1&query=Catedral+San+Luis+Beltran+Tibu+Norte+de+Santander+Colombia" target="_blank" rel="noopener">Cómo llegar a la misa 📍</a>
+  <div class="ornament" style="margin-top:28px">❦</div>
+  <div class="kicker">Después, celebremos juntos</div>
+  <h2 class="script">La recepción</h2>
+  <div class="details">
+    <div class="detail"><span>Fecha</span><strong>Sábado<br>9 de enero de 2027</strong></div>
+    <div class="detail"><span>Hora</span><strong>7:30 p. m.</strong></div>
+  </div>
+  <p><strong>El Kiosko de Lumar</strong><br>Barrio Las Delicias</p>
+  <a class="button" href="https://www.google.com/maps/search/?api=1&query=El+Kiosko+de+Lumar+Barrio+Las+Delicias+Tibu+Norte+de+Santander+Colombia" target="_blank" rel="noopener">Cómo llegar a la recepción 📍</a>
+</section>
+
+<section>
+  <div class="kicker">Tu presencia hará esta noche más especial</div>
+  <h2 class="script">¿Nos acompañas?</h2>
+  <p>Por favor, confirma tu asistencia e indícanos cuántas personas nos acompañarán.</p>
+  <p class="small">Pulsa el botón para enviarnos tu confirmación por WhatsApp.</p>
+  <a class="button" href="https://wa.me/573232811716?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20los%20XV%20de%20Ana%20Kamila.%20Asistiremos%3A%20____%20personas." target="_blank" rel="noopener">Confirmar asistencia por WhatsApp</a>
+  <div class="ornament" style="margin-top:22px">♡ ✧ ♡</div>
+  <h2 class="script">¡Te esperamos!</h2>
+</section>
+<footer>Con amor, la familia de Ana Kamila · XV años · 2027</footer>
+</main>
+</body>
+</html>
